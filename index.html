@@ -99,7 +99,7 @@
     header {
       padding: 2.75rem 0 0;
       display: flex;
-      align-items: center;
+      align-items: baseline;
       justify-content: space-between;
     }
     .wordmark {
@@ -109,12 +109,11 @@
       letter-spacing: 0.04em;
       text-decoration: none;
       display: inline-flex;
-      align-items: center;
-      gap: 0.6rem;
+      align-items: baseline;
     }
-    .wordmark svg { width: 1.5rem; height: auto; flex: none; }
+    /* the full stop in the name is the mark, at full-stop size */
+    .wordmark svg { height: 0.2em; width: auto; flex: none; margin: 0 0.19em; }
     .wordmark svg circle { fill: var(--accent); }
-    .wordmark b { color: var(--accent); font-weight: 600; }
     .header-note {
       font-family: var(--mono);
       font-size: 0.75rem;
@@ -297,7 +296,7 @@
   <div class="page">
 
     <header>
-      <a class="wordmark" href="/"><svg viewBox="112 128 288 256" aria-hidden="true"><path d="M160 128H384V224H160A48 48 0 0 1 160 128Z" fill="currentColor"/><path d="M128 288H352A48 48 0 0 1 352 384H128Z" fill="currentColor"/><circle cx="256" cy="256" r="32"/></svg><span>sofyt<b>.</b>mx</span></a>
+      <a class="wordmark" href="/" aria-label="sofyt.mx"><span>sofyt</span><svg viewBox="112 128 288 256" aria-hidden="true"><path d="M160 128H384V224H160A48 48 0 0 1 160 128Z" fill="currentColor"/><path d="M128 288H352A48 48 0 0 1 352 384H128Z" fill="currentColor"/><circle cx="256" cy="256" r="32"/></svg><span>mx</span></a>
       <span class="header-note">a small studio</span>
     </header>
 
