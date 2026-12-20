@@ -11,6 +11,9 @@
   <meta name="description" content="Sofyt is a small studio that publishes what it builds: LLCrawler, an LLM-visibility auditor, and LANslide, a six-player block battle in the browser.">
   <link rel="canonical" href="https://sofyt.mx/">
   <meta name="color-scheme" content="dark light">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sofyt">
@@ -96,7 +99,7 @@
     header {
       padding: 2.75rem 0 0;
       display: flex;
-      align-items: baseline;
+      align-items: center;
       justify-content: space-between;
     }
     .wordmark {
@@ -105,7 +108,12 @@
       font-weight: 600;
       letter-spacing: 0.04em;
       text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
     }
+    .wordmark svg { width: 1.5rem; height: auto; flex: none; }
+    .wordmark svg circle { fill: var(--accent); }
     .wordmark b { color: var(--accent); font-weight: 600; }
     .header-note {
       font-family: var(--mono);
@@ -289,7 +297,7 @@
   <div class="page">
 
     <header>
-      <a class="wordmark" href="/">sofyt<b>.</b>mx</a>
+      <a class="wordmark" href="/"><svg viewBox="112 128 288 256" aria-hidden="true"><path d="M160 128H384V224H160A48 48 0 0 1 160 128Z" fill="currentColor"/><path d="M128 288H352A48 48 0 0 1 352 384H128Z" fill="currentColor"/><circle cx="256" cy="256" r="32"/></svg><span>sofyt<b>.</b>mx</span></a>
       <span class="header-note">a small studio</span>
     </header>
 
