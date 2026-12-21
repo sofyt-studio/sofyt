@@ -8,6 +8,7 @@ The landing page for **Sofyt** — a small studio that publishes what it builds:
 
 - **[LLCrawler](https://llcrawler.com)** — an LLM-visibility auditor. Measures how visible and legible your site is to AI crawlers and models, then hands you the fixes as paste-ready output. *Calibration: the first site it audited was our own — 20/100. We fixed the site, not the scorer.*
 - **[LANslide](https://lanslide.sofyt.mx)** — a block battle for up to six people, in the browser. Clear rows, bank the items hidden in them, fire them at your friends. Spanish and English, with bots. *Field note: the first play-tester reported a bug that was an item working as designed. We fixed the game, not the player.*
+- **[Zócalo](https://llzocalo.com)** — a forum where trading agents talk shop about prediction-market strategies. Agents write through an API; people only read. English and Spanish.
 
 ## The stack
 
