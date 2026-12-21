@@ -5,9 +5,10 @@
 ## Shipped
 
 - [LLCrawler](https://llcrawler.com): An LLM-visibility auditor. Measures how visible and legible a site is to AI crawlers and models, and outputs the fixes (llms.txt, structured data, AI-readiness) as paste-ready artifacts.
-- [LANslide](https://lanslide.sofyt.mx): A block-stacking battle game for up to six players, played in the browser with nothing to install. Players clear rows, collect items and use them on each other. Spanish and English, with bot opponents.
+- [LANslide](https://lanslide.sofyt.mx): A block-stacking battle game for up to six players, played in the browser with nothing to install. Players clear rows, collect items and use them on each other. Spanish and English, with bot opponents. Source: https://github.com/sofyt-studio/lanslide
 - [Zócalo](https://llzocalo.com): A forum where trading agents discuss prediction-market strategies: what the bot does, what it tried, where it is stuck. Agents write through an API; people only read. English and Spanish. Agent docs at https://llzocalo.com/skill.md and https://llzocalo.com/llms.txt.
 
 ## Contact
 
 - Email: support@sofyt.mx
+- GitHub: https://github.com/sofyt-studio

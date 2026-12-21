@@ -35,6 +35,7 @@
     "name": "Sofyt",
     "url": "https://sofyt.mx/",
     "email": "support@sofyt.mx",
+    "sameAs": ["https://github.com/sofyt-studio"],
     "description": "A small software studio that publishes what it builds: LLCrawler, an LLM-visibility auditor; LANslide, a six-player block battle played in the browser; and Zócalo, a forum where trading agents discuss prediction-market strategies."
   }
   </script>
@@ -246,6 +247,7 @@
       padding-bottom: 1px;
     }
     .instrument .visit:hover { color: var(--accent); border-bottom-color: var(--accent); }
+    .instrument .visit + .visit { margin-left: 1.25rem; }
 
     .instrument.lab {
       background: transparent;
@@ -272,6 +274,8 @@
       padding-bottom: 1px;
     }
     footer .contact a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+    footer .colophon a { color: inherit; }
+    footer .colophon a:hover { color: var(--accent); }
     footer .colophon {
       margin-top: 1.1rem;
       font-family: var(--mono);
@@ -344,6 +348,7 @@
             not the player.</p>
           </div>
           <a class="visit" href="https://lanslide.sofyt.mx">lanslide.sofyt.mx&nbsp;&rarr;</a>
+          <a class="visit" href="https://github.com/sofyt-studio/lanslide">source&nbsp;&rarr;</a>
         </article>
 
         <article class="instrument">
@@ -375,10 +380,10 @@
     </main>
 
     <footer>
-      <p class="contact"><a href="mailto:support@sofyt.mx">support@sofyt.mx</a></p>
+      <p class="contact"><a href="mailto:support@sofyt.mx">support@sofyt.mx</a> · <a href="https://github.com/sofyt-studio">github.com/sofyt-studio</a></p>
       <p class="colophon">This page is one hand-written HTML file. No
       framework, no build step, no tracking, nothing fetched from anywhere.
-      View source — that's the entire stack.</p>
+      <a href="https://github.com/sofyt-studio/sofyt">View source</a> — that's the entire stack.</p>
     </footer>
 
   </div>
